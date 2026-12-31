@@ -3,10 +3,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-180.png">
 <title>Bloom</title>
-<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Bloom"><meta name="theme-color" content="#cf3470">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Bloom"><meta name="theme-color" content="#f5d1d5">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Yeseva+One&display=swap">
 <style>
-:root{--rose:#cf3470;--petal:#ff9dbd;--blush:#ffe4ed;--ink:#4d1230;--soft:#8a4a66;--leaf:#3f7d53;--pollen:#f7c948}
+:root{--rose:#cf3470;--petal:#ff9dbd;--blush:#fdeef0;--bg:#f5d1d5;--ink:#4d1230;--soft:#8a4a66;--leaf:#3f7d53;--pollen:#f7c948}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;color-scheme:light;background:#fff;color:var(--ink);font:16px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip;padding-bottom:88px}
 h1,h2,h3{font-family:"Yeseva One",Georgia,serif;font-weight:400;line-height:1.12;margin:0}
@@ -23,11 +23,11 @@ textarea{min-height:130px;resize:vertical}
 </style></head><body>
 <style>
 #note{background:var(--ink);color:#fff;font-size:14px}#note .row{min-height:44px}#note button{color:#fff;text-decoration:underline;font-weight:600}
-.hero{background:var(--rose);color:#fff;position:relative;overflow:hidden;min-height:430px;display:flex}
+.hero{background:var(--bg);color:var(--ink);position:relative;overflow:hidden;min-height:430px;display:flex}
 .hero svg.art{position:absolute;inset:auto 0 0 0;width:100%;height:210px}
 .hero .wrap{position:relative;width:100%;padding-top:22px;padding-bottom:190px}
 .hero h1{font-size:clamp(30px,8.6vw,46px);line-height:1.1;margin:14px 0 8px;text-wrap:balance}
-.hero button{color:#fff;font-weight:600;border:1.5px solid #ffffffa0}
+.hero button{color:var(--ink);font-weight:600;background:#ffffffb0}
 .head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
 .moods{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px}.moods button{padding:4px 0;font-size:13px;height:auto;border-radius:14px}.moods svg{display:block;margin:auto;width:44px;height:44px}
 .moods [aria-pressed=true]{background:var(--ink);color:#fff}
@@ -47,7 +47,7 @@ textarea{min-height:130px;resize:vertical}
 .set{display:grid;grid-template-columns:44px 1fr 1fr 44px 36px;gap:6px;align-items:center;margin-top:6px}.set input{text-align:center;padding:8px 4px}.set .ck{padding:0;justify-content:center}.set .x{width:36px}
 .jr{padding:16px 0;border-bottom:1px solid #f8d3e0}.jr p{white-space:pre-wrap;overflow-wrap:anywhere}
 .month{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;text-align:center;font-size:13px;color:var(--soft)}.month svg{width:100%;max-width:44px}
-.year{display:grid;gap:5px}.year div{display:grid;grid-template-columns:34px repeat(31,minmax(0,1fr));gap:2px;align-items:center;font-size:13px}.year i{aspect-ratio:1;border-radius:50%;background:#fff}
+.year{display:grid;gap:5px}.year div{display:grid;grid-template-columns:34px repeat(31,minmax(0,1fr));gap:2px;align-items:center;font-size:13px}.year i{aspect-ratio:1;border-radius:50%;background:var(--rose)}
 .big{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.big b{display:block;font:400 42px/1 "Yeseva One",serif;color:var(--rose)}
 .mbar{display:grid;grid-template-columns:34px 78px 1fr 28px;gap:8px;align-items:center;margin:6px 0}.mbar svg{width:34px;height:34px}.mbar u{display:block;height:14px;border-radius:7px}
 nav{position:fixed;inset:auto 0 0 0;background:#fff;border-top:1.5px solid var(--petal);z-index:5}nav div{max-width:680px;margin:auto;display:grid;grid-template-columns:repeat(5,1fr);padding:4px 4px 10px}
@@ -55,7 +55,7 @@ nav button{font-size:13px;font-weight:600;padding:4px 0;color:var(--soft);border
 dialog{border:0;border-radius:24px 24px 0 0;padding:20px 18px 26px;width:100%;max-width:680px;margin:auto auto 0;max-height:86vh;color:var(--ink);overflow:auto}dialog::backdrop{background:#4d123099}dialog label{display:block;font-weight:600;margin:12px 0 4px}
 details{border-bottom:1px solid #f8d3e0}summary{font-weight:700;padding:13px 0;cursor:pointer;min-height:48px}details ol{margin:0 0 14px;padding-left:22px}details li{margin:5px 0}.foot{display:flex;gap:10px;flex-wrap:wrap}.foot button{flex:1 1 150px}
 body.gate nav,body.ro form,body.ro .compose,body.ro .foot [data-a=req]{display:none}body.gate{padding-bottom:0}:where(body.ro) :disabled{opacity:1}:where(body.ro button):disabled{color:inherit}body.ro .hero button,body.ro .head [data-a=edit],body.ro .x{display:none}
-.auth{background:var(--rose);min-height:100vh;color:#fff;position:relative;overflow:hidden;padding-bottom:230px}.auth svg.art{position:absolute;inset:auto 0 0 0;width:100%;height:210px}.auth .wrap{max-width:440px;padding-top:44px}.auth h1{font-size:42px}.auth label{display:block;font-weight:600;margin:16px 0 5px}.auth input{color:var(--ink);border-color:#fff}.auth .go{background:#fff;color:var(--rose);font-weight:700;width:100%;margin-top:20px}.auth .lk{color:#fff;text-decoration:underline;font-weight:600;padding:0;margin-right:22px}.auth .msg{margin-top:14px;font-weight:600}.auth .msg:empty{display:none}
+.auth{background:var(--bg);min-height:100vh;color:var(--ink);position:relative;overflow:hidden;padding-bottom:230px}.auth svg.art{position:absolute;inset:auto 0 0 0;width:100%;height:210px}.auth .wrap{max-width:440px;padding-top:44px}.auth h1{font-size:42px}.auth label{display:block;font-weight:600;margin:16px 0 5px}.auth input{color:var(--ink);border-color:#fff}.auth .go{background:var(--rose);color:#fff;font-weight:700;width:100%;margin-top:20px}.auth .lk{color:var(--ink);text-decoration:underline;font-weight:600;padding:0;margin-right:22px}.auth .msg{margin-top:14px;font-weight:600}.auth .msg:empty{display:none}
 .rq{border-bottom:1px solid #f8d3e0;padding:18px 0}.rq p{white-space:pre-wrap;overflow-wrap:anywhere;margin:4px 0 10px}.rq textarea{min-height:70px;margin:8px 0}
 #toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%);background:var(--ink);color:#fff;border-radius:22px;padding:10px 18px;z-index:9;font-weight:600;width:max-content;max-width:90vw}#toast:empty{display:none}
 </style>
@@ -159,7 +159,7 @@ gar(){const t=today(),M=t.slice(0,7),f=D(M+'-01'),N=new Date(f.getFullYear(),f.g
  <section class="band"><div class="wrap"><h2 style="margin-bottom:12px">${f.toLocaleDateString('en-US',{month:'long'})}</h2><div class="month">${'<span></span>'.repeat(f.getDay())}${Array.from({length:N},(_,i)=>{const d=`${M}-${p2(i+1)}`,k=S.log[d]||{};return`<div>${d>t?'<svg viewBox="-50 -50 100 100"><circle r="9" fill="#ffb3cb"/></svg>':bloom(j=>k[PET[j][0]])}${i+1}</div>`}).join('')}</div></div></section>
  <section><div class="wrap"><h2 style="margin-bottom:10px">Rewards</h2>${S.rw.map(r=>`<div class="li"><div class="g"><strong>${E(r.t)}</strong><br><span class="mut">${r.c} petals</span></div><button class="${purse()>=r.c?'pri':'sec'}" data-a="claim" data-id="${r.id}" ${purse()>=r.c?'':'disabled'}>${purse()>=r.c?'Claim':`${r.c-purse()} to go`}</button><button class="x" data-a="delrw" data-id="${r.id}" aria-label="Delete reward">×</button></div>`).join('')||'<p class="mut">Add a treat to save petals for.</p>'}<form class="add" data-f="rw"><input id="rwt" aria-label="Reward" placeholder="Add a reward" autocomplete="off"><input id="rwc" aria-label="Petals needed" inputmode="numeric" placeholder="Petals" style="width:88px;flex:none"><button class="pri">Add</button></form>${S.got.length?`<p class="mut" style="margin-top:12px">Claimed: ${S.got.map(g=>E(g.t)).join(', ')}</p>`:''}</div></section>
  <section class="band"><div class="wrap"><h2 style="margin-bottom:12px">Your moods</h2>${mc.map(([m,c])=>`<div class="mbar">${face(m[0])}<span>${m[1]}</span><u style="width:${c/mx*100}%;background:${m[2]}"></u><strong>${c}</strong></div>`).join('')}</div></section>
- <section style="background:var(--rose);color:#fff"><div class="wrap"><h2>${Y} at a glance</h2><p style="margin:6px 0 14px">${t<Y+'-01-01'?'The year starts soon. ':''}Each dot is a day. It fills in as you open petals.</p><div class="year">${Array.from({length:12},(_,m)=>`<div>${new Date(Y,m,1).toLocaleDateString('en-US',{month:'short'})}${Array.from({length:new Date(Y,m+1,0).getDate()},(_,i)=>`<i style="opacity:${.25+n(`${Y}-${p2(m+1)}-${p2(i+1)}`)*.107}"></i>`).join('')}</div>`).join('')}</div></div></section>`}};
+ <section style="background:var(--bg)"><div class="wrap"><h2>${Y} at a glance</h2><p style="margin:6px 0 14px">${t<Y+'-01-01'?'The year starts soon. ':''}Each dot is a day. It fills in as you open petals.</p><div class="year">${Array.from({length:12},(_,m)=>`<div>${new Date(Y,m,1).toLocaleDateString('en-US',{month:'short'})}${Array.from({length:new Date(Y,m+1,0).getDate()},(_,i)=>`<i style="opacity:${.18+n(`${Y}-${p2(m+1)}-${p2(i+1)}`)*.117}"></i>`).join('')}</div>`).join('')}</div></div></section>`}};
 const SAMPLE_EV=[[0,0,'Family dinner','6:00 PM'],[2,1,'Work shift','4:00 PM to 9:00 PM'],[3,1,'Work shift','10:00 AM to 3:00 PM'],[5,0,'Dentist','2:30 PM'],[-2,1,'Work shift','4:00 PM to 8:00 PM']];
 const TABS=[['today','Today','<path d="M12 21v-8M12 13a4 4 0 100-8 4 4 0 000 8zM12 18c-4 0-6-2-6-4 4 0 6 2 6 4zM12 18c4 0 6-2 6-4-4 0-6 2-6 4z"/>'],['cal','Calendar','<path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/>'],['wo','Workouts','<path d="M3 9v6M6 7v10M18 7v10M21 9v6M6 12h12"/>'],['jr','Journal','<path d="M5 4h12a2 2 0 012 2v14H7a2 2 0 01-2-2zM9 9h6M9 13h6"/>'],['gar','Garden','<path d="M12 12m-3 0a3 3 0 106 0 3 3 0 10-6 0M12 9V4M12 20v-5M15 12h5M4 12h5M14 10l3-3M7 17l3-3M14 14l3 3M7 7l3 3"/>']];
 function draw(){document.body.classList.toggle('gate',view!=='app');document.body.classList.toggle('ro',RO);if(view!=='app'){$('#note').innerHTML='';$('#app').innerHTML=GATE[view]();return}save();$('#app').innerHTML=V[tab]()+'<section><div class="wrap foot"><button class="sec" data-a="how">How to use this page</button><button class="sec" data-a="req">Request something</button></div></section>';$('#nav').innerHTML=TABS.map(t=>`<button data-a="tab" data-id="${t[0]}" ${t[0]===tab?'aria-current="page"':''}><svg viewBox="0 0 24 24" aria-hidden="true">${t[2]}</svg>${t[1]}</button>`).join('');
